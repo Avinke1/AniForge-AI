@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AniForge local development and generated media
+.env.*
+!.env.example
+uploads/
+outputs/
+*.pdf
+*.mp4
+*.mov

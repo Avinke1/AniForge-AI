@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Plan an animation scene with AniForge AI.">
+  <title>AniForge AI — Animation Studio</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="AniForge AI home">
+        <span class="brand-mark" aria-hidden="true">AF</span>
+        <span>AniForge <strong>AI</strong></span>
+      </a>
+      <span class="prototype-tag">PROTOTYPE</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">YOUR STORY, FRAME BY FRAME</p>
+      <h1>Plan your next <span>animated scene.</span></h1>
+      <p class="intro-copy">Describe a scene, choose a look, and set the clip length. This starter saves your request settings; video rendering will be connected in a later version.</p>
+    </section>
+
+    <section class="studio" aria-labelledby="studio-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SCENE BUILDER</p>
+          <h2 id="studio-title">Create a scene request</h2>
+        </div>
+        <span class="step-label">STEP 1 OF 3</span>
+      </div>
+
+      <form id="scene-form">
+        <label for="prompt">Scene description</label>
+        <textarea id="prompt" name="prompt" minlength="10" maxlength="2000" required placeholder="Example: A young warrior runs through a magical forest while glowing butterflies circle around him."></textarea>
+        <div class="field-hint"><span>Describe the action, setting, and mood.</span><span id="char-count">0 / 2000</span></div>
+
+        <div class="controls">
+          <div>
+            <label for="style">Visual style</label>
+            <select id="style" name="style">
+              <option>3D Fantasy</option>
+              <option>2D Anime</option>
+              <option>Cinematic 3D</option>
+            </select>
+          </div>
+          <div>
+            <label for="duration">Clip duration</label>
+            <select id="duration" name="duration">
+              <option value="5">5 seconds</option>
+              <option value="10">10 seconds</option>
+              <option value="15" selected>15 seconds</option>
+              <option value="30">30 seconds</option>
+            </select>
+          </div>
+        </div>
+
+        <button id="submit-button" type="submit"><span>Send scene request</span><span aria-hidden="true">→</span></button>
+      </form>
+      <div id="result" class="result" role="status" aria-live="polite" hidden></div>
+    </section>
+
+    <aside class="notice">
+      <span class="notice-icon" aria-hidden="true">i</span>
+      <p><strong>Prototype note:</strong> This version does not generate or save a video. It checks your request and shows the settings you selected.</p>
+    </aside>
+
+    <footer>Built as an early AniForge AI project prototype.</footer>
+  </main>
+</body>
+</html>
